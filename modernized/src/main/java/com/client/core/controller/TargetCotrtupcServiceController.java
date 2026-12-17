@@ -1,0 +1,59 @@
+package com.client.core.controller;
+
+
+import jakarta.validation.Valid;
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.PostMapping;
+import org.springframework.web.bind.annotation.RequestBody;
+import org.springframework.web.bind.annotation.RequestMapping;
+import org.springframework.web.bind.annotation.RestController;
+import com.client.core.dto.TargetCotrtupcServiceRequest;
+import com.client.core.dto.TargetCotrtupcServiceResponse;
+import com.client.core.service.TargetCotrtupcServiceService;
+import com.client.core.service.TargetCotrtupcServiceService.ModernizedOperationResult;
+import io.swagger.v3.oas.annotations.Operation;
+import io.swagger.v3.oas.annotations.tags.Tag;
+import lombok.RequiredArgsConstructor;
+import lombok.extern.slf4j.Slf4j;
+import org.springframework.http.ResponseEntity;
+import org.springframework.web.bind.annotation.*;
+
+import java.util.Map;
+
+/**
+ * Modernized Spring Boot REST Controller: TargetCotrtupcServiceController
+ *
+ * RESTful HTTP boundary for modernized COBOL module: target_CotrtupcService
+ * Generation Strategy: Enterprise Modernization
+ */
+@Slf4j
+@RestController
+@RequestMapping("/api/v1/core/target_cotrtupcservice")
+@Tag(name = "TargetCotrtupcServiceController", description = "REST API Controller for target_CotrtupcService")
+public class TargetCotrtupcServiceController {
+
+    private final TargetCotrtupcServiceService service;
+
+    public TargetCotrtupcServiceController(TargetCotrtupcServiceService service) {
+        this.service = service;
+    }
+
+    @GetMapping("/health")
+    @Operation(summary = "Health check and module status", description = "Verifies TargetCotrtupcServiceService status and legacy metadata")
+    public ResponseEntity<Map<String, Object>> getHealth() {
+        return ResponseEntity.ok(Map.of(
+            "moduleId", service.getModuleId(),
+            "sourcePath", service.getSourcePath(),
+            "status", "ACTIVE",
+            "framework", "Spring Boot 3.3.0"
+        ));
+    }
+
+    @PostMapping("/targetcotrtupcservice001")
+    @Operation(summary = "Execute target_CotrtupcService Transaction Processing", description = "Endpoint invoking TargetCotrtupcServiceService#executeTargetCotrtupcservice001 (Rule BR-TARGET_COTRTUPCSERVICE-001)")
+    public ResponseEntity<TargetCotrtupcServiceResponse> handleTargetCotrtupcservice001(@Valid @RequestBody(required = false) TargetCotrtupcServiceRequest request) {
+        log.info("REST POST /api/v1/core/target_cotrtupcservice/targetcotrtupcservice001 invoked");
+        TargetCotrtupcServiceResponse result = service.executeTargetCotrtupcservice001(request);
+        return ResponseEntity.ok(result);
+    }
+}
