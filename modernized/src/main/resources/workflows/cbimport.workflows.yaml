@@ -1,0 +1,13 @@
+# Google Cloud Workflows definition modernized from JCL: CBIMPORT
+# Source: app/jcl/CBIMPORT.jcl
+# __SERVICE_URL__ is replaced with the Cloud Run URL by Agent 09's Terraform.
+main:
+  params: [args]
+  steps:
+    - init:
+        assign:
+          - executionId: ${sys.get_env("GOOGLE_CLOUD_WORKFLOW_EXECUTION_ID")}
+    - step01:
+        raise: "Step STEP01 runs program CBIMPORT, which is not part of the modernized application"
+    - finalize:
+        return: ${"Job cbimport completed, execution " + executionId}
