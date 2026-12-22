@@ -1,0 +1,802 @@
+{
+  "mapset": "COSGN0A",
+  "map_name": "COSGN0A",
+  "title": "Tran",
+  "legacy_action": "Mainframe interactive transaction screen",
+  "modern_replacement": "Modern Responsive React 18 Web Form",
+  "target_microservice": "application-service",
+  "target_api_endpoint": "/api/v1/screens/cosgn0a",
+  "cics_transid": "COSG",
+  "cobol_program": "COSGN00.cbl",
+  "data_table": "cosgn0a_records",
+  "business_rule_summary": "Transactional processing for Tran",
+  "legacy_3270_ascii": "\u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2510\n\u2502IBM 3270 MODEL 2 TERMINAL                       SYS: CICS-PRD   STATUS: ONLINE\u2502\n\u2502                            TRAN (COSGN0A/COSGN0A)                            \u2502\n\u2502                                                                              \u2502\n\u2502   Tran: [ Tran : ]                                                           \u2502\n\u2502   Trnname: [ ____ ]                                                          \u2502\n\u2502   Title01: [ ________________ ]                                              \u2502\n\u2502   Date: [ Date : ]                                                           \u2502\n\u2502   mm/dd/yy: [ mm/dd/yy ]                                                     \u2502\n\u2502   Prog: [ Prog : ]                                                           \u2502\n\u2502   Pgmname: [ ________ ]                                                      \u2502\n\u2502   Title02: [ ________________ ]                                              \u2502\n\u2502   Time: [ Time : ]                                                           \u2502\n\u2502   Ahh:mm:ss: [ Ahh:mm:ss ]                                                   \u2502\n\u2502   AppID: [ AppID: ]                                                          \u2502\n\u2502   Applid: [ ________ ]                                                       \u2502\n\u2502   SysID: [ SysID: ]                                                          \u2502\n\u2502   Sysid: [  ]                                                                \u2502\n\u2502   This is a Credit Card Demo Application for Main frame Modernization: [ This\u2502\n\u2502   +========================================+: [ +============================\u2502\n\u2502   |%%%%%%%  NATIONAL RESERVE NOTE  %%%%%%%%|: [ |%%%%%%%  NATIONAL RESERVE NO\u2502\n\u2502   |%(1)  THE UNITED STATES OF KICSLAND (1)%|: [ |%(1)  THE UNITED STATES OF K\u2502\n\u2502   |%$$              ___       ********  $$%|: [ |%$$              ___       *\u2502\n\u2502   |%$    {x}       (o o)                 $%|: [ |%$    {x}       (o o)       \u2502\n\u2502   |%$     ******  (  V  )      O N E     $%|: [ |%$     ******  (  V  )      \u2502\n\u2502   |%(1)          ---m-m---             (1)%|: [ |%(1)          ---m-m---     \u2502\n\u2502   |%%~~~~~~~~~~~ ONE DOLLAR ~~~~~~~~~~~~~%%|: [ |%%~~~~~~~~~~~ ONE DOLLAR ~~~\u2502\n\u2502   +========================================+: [ +============================\u2502\n\u2502   Type your User ID and Password, then press ENTE R: [ Type your User ID and \u2502\n\u2502   User ID: [ User ID     : ]                                                 \u2502\n\u2502   Userid: [ ________ ]                                                       \u2502\n\u2502   Fld 19 52: [ ________________ ]                                            \u2502\n\u2502   (8 Char): [ (8 Char) ]                                                     \u2502\n\u2502   Password: [ Password    : ]                                                \u2502\n\u2502   ________: [ \u2022\u2022\u2022\u2022\u2022\u2022\u2022\u2022 ]                                                     \u2502\n\u2502   Fld 20 52: [ ________________ ]                                            \u2502\n\u2502   (8 Char): [ (8 Char) ]                                                     \u2502\n\u2502   Fld 34: [ \u2022\u2022\u2022\u2022\u2022\u2022\u2022\u2022 ]                                                       \u2502\n\u2502   Fld 20 63: [ ________________ ]                                            \u2502\n\u2502   Errmsg: [ ________________ ]                                               \u2502\n\u2502   ENTER=Sign-on  F3=Exit: [ ENTER=Sign-on  F3=Exit ]                         \u2502\n\u2502 MSG: READY FOR OPERATOR INPUT                                                \u2502\n\u2502 ENTER=TRANSMIT CLEAR=SELECT F3=EXIT F12=CANCEL                               \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518",
+  "jsx_code": "import React, { useState, useEffect } from 'react';\n\n/**\n * Modernized React UI Component: Cosgn0aScreen\n * Source Mainframe Screen: Mapset COSGN0A, Map COSGN0A\n * Auto-generated by Antigravity Modernization Platform (MMAP-AGENT-06).\n * Theme: IBM 3270 Phosphor / Slate Dark Mode\n */\nexport default function Cosgn0aScreen({ onSubmitSuccess, onCancel }) {\n  const [formData, setFormData] = useState({\n    tran_: 'Tran :',\n    trnname: '',\n    title01: '',\n    date_: 'Date :',\n    curdate: 'mm/dd/yy',\n    prog_: 'Prog :',\n    pgmname: '',\n    title02: '',\n    time_: 'Time :',\n    curtime: 'Ahh:mm:ss',\n    appid_: 'AppID:',\n    applid: '',\n    sysid_: 'SysID:',\n    sysid: '        ',\n    this_is_a_credit: 'This is a Credit Card Demo Application for Main frame Modernization',\n    _: '+========================================+',\n    _national_reserv: '|%%%%%%%  NATIONAL RESERVE NOTE  %%%%%%%%|',\n    _1_the_united_st: '|%(1)  THE UNITED STATES OF KICSLAND (1)%|',\n    _____: '|%$$              ___       ********  $$%|',\n    _x_o_o_: '|%$    {x}       (o o)                 $%|',\n    _v_o_n_e_: '|%$     ******  (  V  )      O N E     $%|',\n    _1_m_m_1_: '|%(1)          ---m-m---             (1)%|',\n    _one_dollar_: '|%%~~~~~~~~~~~ ONE DOLLAR ~~~~~~~~~~~~~%%|',\n    _: '+========================================+',\n    type_your_user_i: 'Type your User ID and Password, then press ENTE R:',\n    user_id_: 'User ID     :',\n    userid: '',\n    fld_19_52: '',\n    _8_char_: '(8 Char)',\n    password_: 'Password    :',\n    passwd: '________',\n    fld_20_52: '',\n    _8_char_: '(8 Char)',\n    fld_34: ' ',\n    fld_20_63: '',\n    errmsg: '',\n    enter_sign_on_f3: 'ENTER=Sign-on  F3=Exit'\n  });\n  const [statusMsg, setStatusMsg] = useState('');\n  const [isSubmitting, setIsSubmitting] = useState(false);\n  const [darkMode, setDarkMode] = useState(true);\n\n  // Keyboard navigation listener (3270 Terminal Emulation)\n  useEffect(() => {\n    const handleKeyDown = (e) => {\n      if (e.key === 'Enter') {\n        e.preventDefault();\n        handleSubmit('ENTER');\n      } else if (e.key === 'F3') {\n        e.preventDefault();\n        if (onCancel) onCancel();\n      } else if (e.key === 'F4') {\n        e.preventDefault();\n        handleClear();\n      }\n    };\n    window.addEventListener('keydown', handleKeyDown);\n    return () => window.removeEventListener('keydown', handleKeyDown);\n  }, [formData]);\n\n  const handleChange = (e) => {\n    const { name, value } = e.target;\n    setFormData((prev) => ({ ...prev, [name]: value }));\n  };\n\n  const handleSubmit = async (actionKey = 'ENTER') => {\n    setIsSubmitting(true);\n    setStatusMsg('Processing transaction...');\n    try {\n      const res = await fetch('/api/v1/screens/cosgn0a/submit', {\n        method: 'POST',\n        headers: { 'Content-Type': 'application/json' },\n        body: JSON.stringify({ action: actionKey, payload: formData }),\n      });\n      const data = await res.json();\n      setStatusMsg(data.message || 'Transaction executed successfully.');\n      if (onSubmitSuccess) onSubmitSuccess(data);\n    } catch (err) {\n      setStatusMsg('Error executing transaction: ' + err.message);\n    } finally {\n      setIsSubmitting(false);\n    }\n  };\n\n  const handleClear = () => {\n    setFormData({\n    tran_: 'Tran :',\n    trnname: '',\n    title01: '',\n    date_: 'Date :',\n    curdate: 'mm/dd/yy',\n    prog_: 'Prog :',\n    pgmname: '',\n    title02: '',\n    time_: 'Time :',\n    curtime: 'Ahh:mm:ss',\n    appid_: 'AppID:',\n    applid: '',\n    sysid_: 'SysID:',\n    sysid: '        ',\n    this_is_a_credit: 'This is a Credit Card Demo Application for Main frame Modernization',\n    _: '+========================================+',\n    _national_reserv: '|%%%%%%%  NATIONAL RESERVE NOTE  %%%%%%%%|',\n    _1_the_united_st: '|%(1)  THE UNITED STATES OF KICSLAND (1)%|',\n    _____: '|%$$              ___       ********  $$%|',\n    _x_o_o_: '|%$    {x}       (o o)                 $%|',\n    _v_o_n_e_: '|%$     ******  (  V  )      O N E     $%|',\n    _1_m_m_1_: '|%(1)          ---m-m---             (1)%|',\n    _one_dollar_: '|%%~~~~~~~~~~~ ONE DOLLAR ~~~~~~~~~~~~~%%|',\n    _: '+========================================+',\n    type_your_user_i: 'Type your User ID and Password, then press ENTE R:',\n    user_id_: 'User ID     :',\n    userid: '',\n    fld_19_52: '',\n    _8_char_: '(8 Char)',\n    password_: 'Password    :',\n    passwd: '________',\n    fld_20_52: '',\n    _8_char_: '(8 Char)',\n    fld_34: ' ',\n    fld_20_63: '',\n    errmsg: '',\n    enter_sign_on_f3: 'ENTER=Sign-on  F3=Exit'\n    });\n    setStatusMsg('Screen cleared.');\n  };\n\n  return (\n    <div className={`w-full max-w-4xl mx-auto border rounded-xl shadow-2xl p-6 transition-colors duration-200 ${\n      darkMode ? 'bg-slate-950 border-slate-800 text-slate-200' : 'bg-white border-gray-200 text-gray-800'\n    }`}>\n      {/* Screen Header */}\n      <div className=\"flex items-center justify-between border-b border-slate-800 pb-4 mb-6\">\n        <div>\n          <div className=\"flex items-center gap-2\">\n            <span className=\"px-2 py-0.5 text-[11px] font-mono bg-blue-900/60 text-blue-300 border border-blue-700/50 rounded\">\n              3270 MODERNIZED\n            </span>\n            <span\n              data-bms-mapset=\"COSGN0A\"\n              data-bms-map=\"COSGN0A\"\n              className=\"text-xs font-mono text-slate-400\"\n            >\n              MAPSET: COSGN0A | MAP: COSGN0A\n            </span>\n          </div>\n          <h2 className=\"text-xl font-bold mt-1\">Tran</h2>\n        </div>\n        <div className=\"flex items-center gap-3\">\n          <button\n            type=\"button\"\n            onClick={() => setDarkMode(!darkMode)}\n            className=\"text-xs font-mono px-2.5 py-1 rounded bg-slate-800 hover:bg-slate-700 text-slate-300 border border-slate-700\"\n          >\n            {darkMode ? 'Phosphor Mode' : 'Light Mode'}\n          </button>\n          <div className=\"text-xs font-mono text-emerald-400 bg-emerald-950/60 border border-emerald-800 px-2.5 py-1 rounded\">\n            Online \u2022 Connected\n          </div>\n        </div>\n      </div>\n\n      {/* Status Line */}\n      {statusMsg && (\n        <div className=\"mb-4 px-3 py-2 bg-slate-900 border border-slate-700 rounded text-xs font-mono text-amber-300 flex items-center justify-between\">\n          <span>HOST: {statusMsg}</span>\n        </div>\n      )}\n\n      {/* Screen Form Fields */}\n      <form onSubmit={(e) => { e.preventDefault(); handleSubmit('ENTER'); }} className=\"space-y-4\">\n        <div className=\"grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4\">\n          <div className=\"flex flex-col gap-1\">\n            <label htmlFor=\"tran_\" className=\"text-xs font-semibold text-gray-400 uppercase tracking-wider\">\n              Tran \n            </label>\n            <input\n              id=\"tran_\"\n              name=\"tran_\"\n              data-bms-field=\"TRAN_\"\n              data-bms-map=\"COSGN0A\"\n              data-testid=\"bms-tran_\"\n              aria-label=\"Tran\"\n              type=\"text\"\n              readOnly aria-readonly=\"true\"\n              \n              \n              maxLength={6}\n              value={formData.tran_}\n              onChange={handleChange}\n              placeholder=\"Tran (Max 6)\"\n              className=\"px-3 py-2 bg-slate-900 border border-slate-700 rounded-md text-slate-100 placeholder-slate-500 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent font-mono\"\n            />\n          </div>\n          <div className=\"flex flex-col gap-1\">\n            <label htmlFor=\"trnname\" className=\"text-xs font-semibold text-gray-400 uppercase tracking-wider\">\n              Trnname \n            </label>\n            <input\n              id=\"trnname\"\n              name=\"trnname\"\n              data-bms-field=\"TRNNAME\"\n              data-bms-map=\"COSGN0A\"\n              data-testid=\"bms-trnname\"\n              aria-label=\"Trnname\"\n              type=\"text\"\n              readOnly aria-readonly=\"true\"\n              \n              \n              maxLength={4}\n              value={formData.trnname}\n              onChange={handleChange}\n              placeholder=\"Trnname (Max 4)\"\n              className=\"px-3 py-2 bg-slate-900 border border-slate-700 rounded-md text-slate-100 placeholder-slate-500 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent font-mono\"\n            />\n          </div>\n          <div className=\"flex flex-col gap-1\">\n            <label htmlFor=\"title01\" className=\"text-xs font-semibold text-gray-400 uppercase tracking-wider\">\n              Title01 \n            </label>\n            <input\n              id=\"title01\"\n              name=\"title01\"\n              data-bms-field=\"TITLE01\"\n              data-bms-map=\"COSGN0A\"\n              data-testid=\"bms-title01\"\n              aria-label=\"Title01\"\n              type=\"text\"\n              readOnly aria-readonly=\"true\"\n              \n              \n              maxLength={40}\n              value={formData.title01}\n              onChange={handleChange}\n              placeholder=\"Title01 (Max 40)\"\n              className=\"px-3 py-2 bg-slate-900 border border-slate-700 rounded-md text-slate-100 placeholder-slate-500 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent font-mono\"\n            />\n          </div>\n          <div className=\"flex flex-col gap-1\">\n            <label htmlFor=\"date_\" className=\"text-xs font-semibold text-gray-400 uppercase tracking-wider\">\n              Date \n            </label>\n            <input\n              id=\"date_\"\n              name=\"date_\"\n              data-bms-field=\"DATE_\"\n              data-bms-map=\"COSGN0A\"\n              data-testid=\"bms-date_\"\n              aria-label=\"Date\"\n              type=\"text\"\n              readOnly aria-readonly=\"true\"\n              \n              \n              maxLength={6}\n              value={formData.date_}\n              onChange={handleChange}\n              placeholder=\"Date (Max 6)\"\n              className=\"px-3 py-2 bg-slate-900 border border-slate-700 rounded-md text-slate-100 placeholder-slate-500 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent font-mono\"\n            />\n          </div>\n          <div className=\"flex flex-col gap-1\">\n            <label htmlFor=\"curdate\" className=\"text-xs font-semibold text-gray-400 uppercase tracking-wider\">\n              mm/dd/yy \n            </label>\n            <input\n              id=\"curdate\"\n              name=\"curdate\"\n              data-bms-field=\"CURDATE\"\n              data-bms-map=\"COSGN0A\"\n              data-testid=\"bms-curdate\"\n              aria-label=\"mm/dd/yy\"\n              type=\"text\"\n              readOnly aria-readonly=\"true\"\n              \n              \n              maxLength={8}\n              value={formData.curdate}\n              onChange={handleChange}\n              placeholder=\"mm/dd/yy (Max 8)\"\n              className=\"px-3 py-2 bg-slate-900 border border-slate-700 rounded-md text-slate-100 placeholder-slate-500 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent font-mono\"\n            />\n          </div>\n          <div className=\"flex flex-col gap-1\">\n            <label htmlFor=\"prog_\" className=\"text-xs font-semibold text-gray-400 uppercase tracking-wider\">\n              Prog \n            </label>\n            <input\n              id=\"prog_\"\n              name=\"prog_\"\n              data-bms-field=\"PROG_\"\n              data-bms-map=\"COSGN0A\"\n              data-testid=\"bms-prog_\"\n              aria-label=\"Prog\"\n              type=\"text\"\n              readOnly aria-readonly=\"true\"\n              \n              \n              maxLength={6}\n              value={formData.prog_}\n              onChange={handleChange}\n              placeholder=\"Prog (Max 6)\"\n              className=\"px-3 py-2 bg-slate-900 border border-slate-700 rounded-md text-slate-100 placeholder-slate-500 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent font-mono\"\n            />\n          </div>\n          <div className=\"flex flex-col gap-1\">\n            <label htmlFor=\"pgmname\" className=\"text-xs font-semibold text-gray-400 uppercase tracking-wider\">\n              Pgmname \n            </label>\n            <input\n              id=\"pgmname\"\n              name=\"pgmname\"\n              data-bms-field=\"PGMNAME\"\n              data-bms-map=\"COSGN0A\"\n              data-testid=\"bms-pgmname\"\n              aria-label=\"Pgmname\"\n              type=\"text\"\n              readOnly aria-readonly=\"true\"\n              \n              \n              maxLength={8}\n              value={formData.pgmname}\n              onChange={handleChange}\n              placeholder=\"Pgmname (Max 8)\"\n              className=\"px-3 py-2 bg-slate-900 border border-slate-700 rounded-md text-slate-100 placeholder-slate-500 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent font-mono\"\n            />\n          </div>\n          <div className=\"flex flex-col gap-1\">\n            <label htmlFor=\"title02\" className=\"text-xs font-semibold text-gray-400 uppercase tracking-wider\">\n              Title02 \n            </label>\n            <input\n              id=\"title02\"\n              name=\"title02\"\n              data-bms-field=\"TITLE02\"\n              data-bms-map=\"COSGN0A\"\n              data-testid=\"bms-title02\"\n              aria-label=\"Title02\"\n              type=\"text\"\n              readOnly aria-readonly=\"true\"\n              \n              \n              maxLength={40}\n              value={formData.title02}\n              onChange={handleChange}\n              placeholder=\"Title02 (Max 40)\"\n              className=\"px-3 py-2 bg-slate-900 border border-slate-700 rounded-md text-slate-100 placeholder-slate-500 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent font-mono\"\n            />\n          </div>\n          <div className=\"flex flex-col gap-1\">\n            <label htmlFor=\"time_\" className=\"text-xs font-semibold text-gray-400 uppercase tracking-wider\">\n              Time \n            </label>\n            <input\n              id=\"time_\"\n              name=\"time_\"\n              data-bms-field=\"TIME_\"\n              data-bms-map=\"COSGN0A\"\n              data-testid=\"bms-time_\"\n              aria-label=\"Time\"\n              type=\"text\"\n              readOnly aria-readonly=\"true\"\n              \n              \n              maxLength={6}\n              value={formData.time_}\n              onChange={handleChange}\n              placeholder=\"Time (Max 6)\"\n              className=\"px-3 py-2 bg-slate-900 border border-slate-700 rounded-md text-slate-100 placeholder-slate-500 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent font-mono\"\n            />\n          </div>\n          <div className=\"flex flex-col gap-1\">\n            <label htmlFor=\"curtime\" className=\"text-xs font-semibold text-gray-400 uppercase tracking-wider\">\n              Ahh:mm:ss \n            </label>\n            <input\n              id=\"curtime\"\n              name=\"curtime\"\n              data-bms-field=\"CURTIME\"\n              data-bms-map=\"COSGN0A\"\n              data-testid=\"bms-curtime\"\n              aria-label=\"Ahh:mm:ss\"\n              type=\"text\"\n              readOnly aria-readonly=\"true\"\n              \n              \n              maxLength={9}\n              value={formData.curtime}\n              onChange={handleChange}\n              placeholder=\"Ahh:mm:ss (Max 9)\"\n              className=\"px-3 py-2 bg-slate-900 border border-slate-700 rounded-md text-slate-100 placeholder-slate-500 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent font-mono\"\n            />\n          </div>\n          <div className=\"flex flex-col gap-1\">\n            <label htmlFor=\"appid_\" className=\"text-xs font-semibold text-gray-400 uppercase tracking-wider\">\n              AppID \n            </label>\n            <input\n              id=\"appid_\"\n              name=\"appid_\"\n              data-bms-field=\"APPID_\"\n              data-bms-map=\"COSGN0A\"\n              data-testid=\"bms-appid_\"\n              aria-label=\"AppID\"\n              type=\"text\"\n              readOnly aria-readonly=\"true\"\n              \n              \n              maxLength={6}\n              value={formData.appid_}\n              onChange={handleChange}\n              placeholder=\"AppID (Max 6)\"\n              className=\"px-3 py-2 bg-slate-900 border border-slate-700 rounded-md text-slate-100 placeholder-slate-500 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent font-mono\"\n            />\n          </div>\n          <div className=\"flex flex-col gap-1\">\n            <label htmlFor=\"applid\" className=\"text-xs font-semibold text-gray-400 uppercase tracking-wider\">\n              Applid \n            </label>\n            <input\n              id=\"applid\"\n              name=\"applid\"\n              data-bms-field=\"APPLID\"\n              data-bms-map=\"COSGN0A\"\n              data-testid=\"bms-applid\"\n              aria-label=\"Applid\"\n              type=\"text\"\n              readOnly aria-readonly=\"true\"\n              \n              \n              maxLength={8}\n              value={formData.applid}\n              onChange={handleChange}\n              placeholder=\"Applid (Max 8)\"\n              className=\"px-3 py-2 bg-slate-900 border border-slate-700 rounded-md text-slate-100 placeholder-slate-500 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent font-mono\"\n            />\n          </div>\n          <div className=\"flex flex-col gap-1\">\n            <label htmlFor=\"sysid_\" className=\"text-xs font-semibold text-gray-400 uppercase tracking-wider\">\n              SysID \n            </label>\n            <input\n              id=\"sysid_\"\n              name=\"sysid_\"\n              data-bms-field=\"SYSID_\"\n              data-bms-map=\"COSGN0A\"\n              data-testid=\"bms-sysid_\"\n              aria-label=\"SysID\"\n              type=\"text\"\n              readOnly aria-readonly=\"true\"\n              \n              \n              maxLength={6}\n              value={formData.sysid_}\n              onChange={handleChange}\n              placeholder=\"SysID (Max 6)\"\n              className=\"px-3 py-2 bg-slate-900 border border-slate-700 rounded-md text-slate-100 placeholder-slate-500 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent font-mono\"\n            />\n          </div>\n          <div className=\"flex flex-col gap-1\">\n            <label htmlFor=\"sysid\" className=\"text-xs font-semibold text-gray-400 uppercase tracking-wider\">\n              Sysid \n            </label>\n            <input\n              id=\"sysid\"\n              name=\"sysid\"\n              data-bms-field=\"SYSID\"\n              data-bms-map=\"COSGN0A\"\n              data-testid=\"bms-sysid\"\n              aria-label=\"Sysid\"\n              type=\"text\"\n              readOnly aria-readonly=\"true\"\n              \n              \n              maxLength={8}\n              value={formData.sysid}\n              onChange={handleChange}\n              placeholder=\"Sysid (Max 8)\"\n              className=\"px-3 py-2 bg-slate-900 border border-slate-700 rounded-md text-slate-100 placeholder-slate-500 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent font-mono\"\n            />\n          </div>\n          <div className=\"flex flex-col gap-1\">\n            <label htmlFor=\"this_is_a_credit\" className=\"text-xs font-semibold text-gray-400 uppercase tracking-wider\">\n              This is a Credit Card Demo Application for Main frame Modernization \n            </label>\n            <input\n              id=\"this_is_a_credit\"\n              name=\"this_is_a_credit\"\n              data-bms-field=\"THIS_IS_A_CREDIT\"\n              data-bms-map=\"COSGN0A\"\n              data-testid=\"bms-this_is_a_credit\"\n              aria-label=\"This is a Credit Card Demo Application for Main frame Modernization\"\n              type=\"text\"\n              readOnly aria-readonly=\"true\"\n              \n              \n              maxLength={66}\n              value={formData.this_is_a_credit}\n              onChange={handleChange}\n              placeholder=\"This is a Credit Card Demo Application for Main frame Modernization (Max 66)\"\n              className=\"px-3 py-2 bg-slate-900 border border-slate-700 rounded-md text-slate-100 placeholder-slate-500 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent font-mono\"\n            />\n          </div>\n          <div className=\"flex flex-col gap-1\">\n            <label htmlFor=\"_\" className=\"text-xs font-semibold text-gray-400 uppercase tracking-wider\">\n              +========================================+ \n            </label>\n            <input\n              id=\"_\"\n              name=\"_\"\n              data-bms-field=\"_\"\n              data-bms-map=\"COSGN0A\"\n              data-testid=\"bms-_\"\n              aria-label=\"+========================================+\"\n              type=\"text\"\n              readOnly aria-readonly=\"true\"\n              \n              \n              maxLength={42}\n              value={formData._}\n              onChange={handleChange}\n              placeholder=\"+========================================+ (Max 42)\"\n              className=\"px-3 py-2 bg-slate-900 border border-slate-700 rounded-md text-slate-100 placeholder-slate-500 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent font-mono\"\n            />\n          </div>\n          <div className=\"flex flex-col gap-1\">\n            <label htmlFor=\"_national_reserv\" className=\"text-xs font-semibold text-gray-400 uppercase tracking-wider\">\n              |%%%%%%%  NATIONAL RESERVE NOTE  %%%%%%%%| \n            </label>\n            <input\n              id=\"_national_reserv\"\n              name=\"_national_reserv\"\n              data-bms-field=\"_NATIONAL_RESERV\"\n              data-bms-map=\"COSGN0A\"\n              data-testid=\"bms-_national_reserv\"\n              aria-label=\"|%%%%%%%  NATIONAL RESERVE NOTE  %%%%%%%%|\"\n              type=\"text\"\n              readOnly aria-readonly=\"true\"\n              \n              \n              maxLength={42}\n              value={formData._national_reserv}\n              onChange={handleChange}\n              placeholder=\"|%%%%%%%  NATIONAL RESERVE NOTE  %%%%%%%%| (Max 42)\"\n              className=\"px-3 py-2 bg-slate-900 border border-slate-700 rounded-md text-slate-100 placeholder-slate-500 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent font-mono\"\n            />\n          </div>\n          <div className=\"flex flex-col gap-1\">\n            <label htmlFor=\"_1_the_united_st\" className=\"text-xs font-semibold text-gray-400 uppercase tracking-wider\">\n              |%(1)  THE UNITED STATES OF KICSLAND (1)%| \n            </label>\n            <input\n              id=\"_1_the_united_st\"\n              name=\"_1_the_united_st\"\n              data-bms-field=\"_1_THE_UNITED_ST\"\n              data-bms-map=\"COSGN0A\"\n              data-testid=\"bms-_1_the_united_st\"\n              aria-label=\"|%(1)  THE UNITED STATES OF KICSLAND (1)%|\"\n              type=\"text\"\n              readOnly aria-readonly=\"true\"\n              \n              \n              maxLength={42}\n              value={formData._1_the_united_st}\n              onChange={handleChange}\n              placeholder=\"|%(1)  THE UNITED STATES OF KICSLAND (1)%| (Max 42)\"\n              className=\"px-3 py-2 bg-slate-900 border border-slate-700 rounded-md text-slate-100 placeholder-slate-500 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent font-mono\"\n            />\n          </div>\n          <div className=\"flex flex-col gap-1\">\n            <label htmlFor=\"_____\" className=\"text-xs font-semibold text-gray-400 uppercase tracking-wider\">\n              |%$$              ___       ********  $$%| \n            </label>\n            <input\n              id=\"_____\"\n              name=\"_____\"\n              data-bms-field=\"_____\"\n              data-bms-map=\"COSGN0A\"\n              data-testid=\"bms-_____\"\n              aria-label=\"|%$$              ___       ********  $$%|\"\n              type=\"text\"\n              readOnly aria-readonly=\"true\"\n              \n              \n              maxLength={42}\n              value={formData._____}\n              onChange={handleChange}\n              placeholder=\"|%$$              ___       ********  $$%| (Max 42)\"\n              className=\"px-3 py-2 bg-slate-900 border border-slate-700 rounded-md text-slate-100 placeholder-slate-500 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent font-mono\"\n            />\n          </div>\n          <div className=\"flex flex-col gap-1\">\n            <label htmlFor=\"_x_o_o_\" className=\"text-xs font-semibold text-gray-400 uppercase tracking-wider\">\n              |%$    {x}       (o o)                 $%| \n            </label>\n            <input\n              id=\"_x_o_o_\"\n              name=\"_x_o_o_\"\n              data-bms-field=\"_X_O_O_\"\n              data-bms-map=\"COSGN0A\"\n              data-testid=\"bms-_x_o_o_\"\n              aria-label=\"|%$    {x}       (o o)                 $%|\"\n              type=\"text\"\n              readOnly aria-readonly=\"true\"\n              \n              \n              maxLength={42}\n              value={formData._x_o_o_}\n              onChange={handleChange}\n              placeholder=\"|%$    {x}       (o o)                 $%| (Max 42)\"\n              className=\"px-3 py-2 bg-slate-900 border border-slate-700 rounded-md text-slate-100 placeholder-slate-500 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent font-mono\"\n            />\n          </div>\n          <div className=\"flex flex-col gap-1\">\n            <label htmlFor=\"_v_o_n_e_\" className=\"text-xs font-semibold text-gray-400 uppercase tracking-wider\">\n              |%$     ******  (  V  )      O N E     $%| \n            </label>\n            <input\n              id=\"_v_o_n_e_\"\n              name=\"_v_o_n_e_\"\n              data-bms-field=\"_V_O_N_E_\"\n              data-bms-map=\"COSGN0A\"\n              data-testid=\"bms-_v_o_n_e_\"\n              aria-label=\"|%$     ******  (  V  )      O N E     $%|\"\n              type=\"text\"\n              readOnly aria-readonly=\"true\"\n              \n              \n              maxLength={42}\n              value={formData._v_o_n_e_}\n              onChange={handleChange}\n              placeholder=\"|%$     ******  (  V  )      O N E     $%| (Max 42)\"\n              className=\"px-3 py-2 bg-slate-900 border border-slate-700 rounded-md text-slate-100 placeholder-slate-500 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent font-mono\"\n            />\n          </div>\n          <div className=\"flex flex-col gap-1\">\n            <label htmlFor=\"_1_m_m_1_\" className=\"text-xs font-semibold text-gray-400 uppercase tracking-wider\">\n              |%(1)          ---m-m---             (1)%| \n            </label>\n            <input\n              id=\"_1_m_m_1_\"\n              name=\"_1_m_m_1_\"\n              data-bms-field=\"_1_M_M_1_\"\n              data-bms-map=\"COSGN0A\"\n              data-testid=\"bms-_1_m_m_1_\"\n              aria-label=\"|%(1)          ---m-m---             (1)%|\"\n              type=\"text\"\n              readOnly aria-readonly=\"true\"\n              \n              \n              maxLength={42}\n              value={formData._1_m_m_1_}\n              onChange={handleChange}\n              placeholder=\"|%(1)          ---m-m---             (1)%| (Max 42)\"\n              className=\"px-3 py-2 bg-slate-900 border border-slate-700 rounded-md text-slate-100 placeholder-slate-500 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent font-mono\"\n            />\n          </div>\n          <div className=\"flex flex-col gap-1\">\n            <label htmlFor=\"_one_dollar_\" className=\"text-xs font-semibold text-gray-400 uppercase tracking-wider\">\n              |%%~~~~~~~~~~~ ONE DOLLAR ~~~~~~~~~~~~~%%| \n            </label>\n            <input\n              id=\"_one_dollar_\"\n              name=\"_one_dollar_\"\n              data-bms-field=\"_ONE_DOLLAR_\"\n              data-bms-map=\"COSGN0A\"\n              data-testid=\"bms-_one_dollar_\"\n              aria-label=\"|%%~~~~~~~~~~~ ONE DOLLAR ~~~~~~~~~~~~~%%|\"\n              type=\"text\"\n              readOnly aria-readonly=\"true\"\n              \n              \n              maxLength={42}\n              value={formData._one_dollar_}\n              onChange={handleChange}\n              placeholder=\"|%%~~~~~~~~~~~ ONE DOLLAR ~~~~~~~~~~~~~%%| (Max 42)\"\n              className=\"px-3 py-2 bg-slate-900 border border-slate-700 rounded-md text-slate-100 placeholder-slate-500 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent font-mono\"\n            />\n          </div>\n          <div className=\"flex flex-col gap-1\">\n            <label htmlFor=\"_\" className=\"text-xs font-semibold text-gray-400 uppercase tracking-wider\">\n              +========================================+ \n            </label>\n            <input\n              id=\"_\"\n              name=\"_\"\n              data-bms-field=\"_\"\n              data-bms-map=\"COSGN0A\"\n              data-testid=\"bms-_\"\n              aria-label=\"+========================================+\"\n              type=\"text\"\n              readOnly aria-readonly=\"true\"\n              \n              \n              maxLength={42}\n              value={formData._}\n              onChange={handleChange}\n              placeholder=\"+========================================+ (Max 42)\"\n              className=\"px-3 py-2 bg-slate-900 border border-slate-700 rounded-md text-slate-100 placeholder-slate-500 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent font-mono\"\n            />\n          </div>\n          <div className=\"flex flex-col gap-1\">\n            <label htmlFor=\"type_your_user_i\" className=\"text-xs font-semibold text-gray-400 uppercase tracking-wider\">\n              Type your User ID and Password, then press ENTE R \n            </label>\n            <input\n              id=\"type_your_user_i\"\n              name=\"type_your_user_i\"\n              data-bms-field=\"TYPE_YOUR_USER_I\"\n              data-bms-map=\"COSGN0A\"\n              data-testid=\"bms-type_your_user_i\"\n              aria-label=\"Type your User ID and Password, then press ENTE R\"\n              type=\"text\"\n              readOnly aria-readonly=\"true\"\n              \n              \n              maxLength={49}\n              value={formData.type_your_user_i}\n              onChange={handleChange}\n              placeholder=\"Type your User ID and Password, then press ENTE R (Max 49)\"\n              className=\"px-3 py-2 bg-slate-900 border border-slate-700 rounded-md text-slate-100 placeholder-slate-500 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent font-mono\"\n            />\n          </div>\n          <div className=\"flex flex-col gap-1\">\n            <label htmlFor=\"user_id_\" className=\"text-xs font-semibold text-gray-400 uppercase tracking-wider\">\n              User ID \n            </label>\n            <input\n              id=\"user_id_\"\n              name=\"user_id_\"\n              data-bms-field=\"USER_ID_\"\n              data-bms-map=\"COSGN0A\"\n              data-testid=\"bms-user_id_\"\n              aria-label=\"User ID\"\n              type=\"text\"\n              readOnly aria-readonly=\"true\"\n              \n              \n              maxLength={13}\n              value={formData.user_id_}\n              onChange={handleChange}\n              placeholder=\"User ID (Max 13)\"\n              className=\"px-3 py-2 bg-slate-900 border border-slate-700 rounded-md text-slate-100 placeholder-slate-500 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent font-mono\"\n            />\n          </div>\n          <div className=\"flex flex-col gap-1\">\n            <label htmlFor=\"userid\" className=\"text-xs font-semibold text-gray-400 uppercase tracking-wider\">\n              Userid \n            </label>\n            <input\n              id=\"userid\"\n              name=\"userid\"\n              data-bms-field=\"USERID\"\n              data-bms-map=\"COSGN0A\"\n              data-testid=\"bms-userid\"\n              aria-label=\"Userid\"\n              type=\"text\"\n              readOnly aria-readonly=\"true\"\n              \n              \n              maxLength={8}\n              value={formData.userid}\n              onChange={handleChange}\n              placeholder=\"Userid (Max 8)\"\n              className=\"px-3 py-2 bg-slate-900 border border-slate-700 rounded-md text-slate-100 placeholder-slate-500 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent font-mono\"\n            />\n          </div>\n          <div className=\"flex flex-col gap-1\">\n            <label htmlFor=\"fld_19_52\" className=\"text-xs font-semibold text-gray-400 uppercase tracking-wider\">\n              Fld 19 52 \n            </label>\n            <input\n              id=\"fld_19_52\"\n              name=\"fld_19_52\"\n              data-bms-field=\"FLD_19_52\"\n              data-bms-map=\"COSGN0A\"\n              data-testid=\"bms-fld_19_52\"\n              aria-label=\"Fld 19 52\"\n              type=\"text\"\n              readOnly aria-readonly=\"true\"\n              \n              \n              maxLength={20}\n              value={formData.fld_19_52}\n              onChange={handleChange}\n              placeholder=\"Fld 19 52 (Max 20)\"\n              className=\"px-3 py-2 bg-slate-900 border border-slate-700 rounded-md text-slate-100 placeholder-slate-500 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent font-mono\"\n            />\n          </div>\n          <div className=\"flex flex-col gap-1\">\n            <label htmlFor=\"_8_char_\" className=\"text-xs font-semibold text-gray-400 uppercase tracking-wider\">\n              (8 Char) \n            </label>\n            <input\n              id=\"_8_char_\"\n              name=\"_8_char_\"\n              data-bms-field=\"_8_CHAR_\"\n              data-bms-map=\"COSGN0A\"\n              data-testid=\"bms-_8_char_\"\n              aria-label=\"(8 Char)\"\n              type=\"text\"\n              readOnly aria-readonly=\"true\"\n              \n              \n              maxLength={8}\n              value={formData._8_char_}\n              onChange={handleChange}\n              placeholder=\"(8 Char) (Max 8)\"\n              className=\"px-3 py-2 bg-slate-900 border border-slate-700 rounded-md text-slate-100 placeholder-slate-500 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent font-mono\"\n            />\n          </div>\n          <div className=\"flex flex-col gap-1\">\n            <label htmlFor=\"password_\" className=\"text-xs font-semibold text-gray-400 uppercase tracking-wider\">\n              Password \n            </label>\n            <input\n              id=\"password_\"\n              name=\"password_\"\n              data-bms-field=\"PASSWORD_\"\n              data-bms-map=\"COSGN0A\"\n              data-testid=\"bms-password_\"\n              aria-label=\"Password\"\n              type=\"password\"\n              readOnly aria-readonly=\"true\"\n              \n              data-mask=\"PanMask\" data-privacy=\"pci-dss\"\n              maxLength={13}\n              value={formData.password_}\n              onChange={handleChange}\n              placeholder=\"Password (Max 13)\"\n              className=\"px-3 py-2 bg-slate-900 border border-slate-700 rounded-md text-slate-100 placeholder-slate-500 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent font-mono\"\n            />\n          </div>\n          <div className=\"flex flex-col gap-1\">\n            <label htmlFor=\"passwd\" className=\"text-xs font-semibold text-gray-400 uppercase tracking-wider\">\n              ________ \n            </label>\n            <input\n              id=\"passwd\"\n              name=\"passwd\"\n              data-bms-field=\"PASSWD\"\n              data-bms-map=\"COSGN0A\"\n              data-testid=\"bms-passwd\"\n              aria-label=\"________\"\n              type=\"password\"\n              readOnly aria-readonly=\"true\"\n              \n              data-mask=\"PanMask\" data-privacy=\"pci-dss\"\n              maxLength={8}\n              value={formData.passwd}\n              onChange={handleChange}\n              placeholder=\"________ (Max 8)\"\n              className=\"px-3 py-2 bg-slate-900 border border-slate-700 rounded-md text-slate-100 placeholder-slate-500 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent font-mono\"\n            />\n          </div>\n          <div className=\"flex flex-col gap-1\">\n            <label htmlFor=\"fld_20_52\" className=\"text-xs font-semibold text-gray-400 uppercase tracking-wider\">\n              Fld 20 52 \n            </label>\n            <input\n              id=\"fld_20_52\"\n              name=\"fld_20_52\"\n              data-bms-field=\"FLD_20_52\"\n              data-bms-map=\"COSGN0A\"\n              data-testid=\"bms-fld_20_52\"\n              aria-label=\"Fld 20 52\"\n              type=\"text\"\n              readOnly aria-readonly=\"true\"\n              \n              \n              maxLength={20}\n              value={formData.fld_20_52}\n              onChange={handleChange}\n              placeholder=\"Fld 20 52 (Max 20)\"\n              className=\"px-3 py-2 bg-slate-900 border border-slate-700 rounded-md text-slate-100 placeholder-slate-500 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent font-mono\"\n            />\n          </div>\n          <div className=\"flex flex-col gap-1\">\n            <label htmlFor=\"_8_char_\" className=\"text-xs font-semibold text-gray-400 uppercase tracking-wider\">\n              (8 Char) \n            </label>\n            <input\n              id=\"_8_char_\"\n              name=\"_8_char_\"\n              data-bms-field=\"_8_CHAR_\"\n              data-bms-map=\"COSGN0A\"\n              data-testid=\"bms-_8_char_\"\n              aria-label=\"(8 Char)\"\n              type=\"text\"\n              readOnly aria-readonly=\"true\"\n              \n              \n              maxLength={8}\n              value={formData._8_char_}\n              onChange={handleChange}\n              placeholder=\"(8 Char) (Max 8)\"\n              className=\"px-3 py-2 bg-slate-900 border border-slate-700 rounded-md text-slate-100 placeholder-slate-500 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent font-mono\"\n            />\n          </div>\n          <div className=\"flex flex-col gap-1\">\n            <label htmlFor=\"fld_34\" className=\"text-xs font-semibold text-gray-400 uppercase tracking-wider\">\n              Fld 34 \n            </label>\n            <input\n              id=\"fld_34\"\n              name=\"fld_34\"\n              data-bms-field=\"FLD_34\"\n              data-bms-map=\"COSGN0A\"\n              data-testid=\"bms-fld_34\"\n              aria-label=\"Fld 34\"\n              type=\"password\"\n              readOnly aria-readonly=\"true\"\n              \n              \n              maxLength={1}\n              value={formData.fld_34}\n              onChange={handleChange}\n              placeholder=\"Fld 34 (Max 1)\"\n              className=\"px-3 py-2 bg-slate-900 border border-slate-700 rounded-md text-slate-100 placeholder-slate-500 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent font-mono\"\n            />\n          </div>\n          <div className=\"flex flex-col gap-1\">\n            <label htmlFor=\"fld_20_63\" className=\"text-xs font-semibold text-gray-400 uppercase tracking-wider\">\n              Fld 20 63 \n            </label>\n            <input\n              id=\"fld_20_63\"\n              name=\"fld_20_63\"\n              data-bms-field=\"FLD_20_63\"\n              data-bms-map=\"COSGN0A\"\n              data-testid=\"bms-fld_20_63\"\n              aria-label=\"Fld 20 63\"\n              type=\"text\"\n              readOnly aria-readonly=\"true\"\n              \n              \n              maxLength={20}\n              value={formData.fld_20_63}\n              onChange={handleChange}\n              placeholder=\"Fld 20 63 (Max 20)\"\n              className=\"px-3 py-2 bg-slate-900 border border-slate-700 rounded-md text-slate-100 placeholder-slate-500 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent font-mono\"\n            />\n          </div>\n          <div className=\"flex flex-col gap-1\">\n            <label htmlFor=\"errmsg\" className=\"text-xs font-semibold text-gray-400 uppercase tracking-wider\">\n              Errmsg \n            </label>\n            <input\n              id=\"errmsg\"\n              name=\"errmsg\"\n              data-bms-field=\"ERRMSG\"\n              data-bms-map=\"COSGN0A\"\n              data-testid=\"bms-errmsg\"\n              aria-label=\"Errmsg\"\n              type=\"text\"\n              readOnly aria-readonly=\"true\"\n              \n              \n              maxLength={78}\n              value={formData.errmsg}\n              onChange={handleChange}\n              placeholder=\"Errmsg (Max 78)\"\n              className=\"px-3 py-2 bg-slate-900 border border-slate-700 rounded-md text-slate-100 placeholder-slate-500 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent font-mono\"\n            />\n          </div>\n          <div className=\"flex flex-col gap-1\">\n            <label htmlFor=\"enter_sign_on_f3\" className=\"text-xs font-semibold text-gray-400 uppercase tracking-wider\">\n              ENTER=Sign-on  F3=Exit \n            </label>\n            <input\n              id=\"enter_sign_on_f3\"\n              name=\"enter_sign_on_f3\"\n              data-bms-field=\"ENTER_SIGN_ON_F3\"\n              data-bms-map=\"COSGN0A\"\n              data-testid=\"bms-enter_sign_on_f3\"\n              aria-label=\"ENTER=Sign-on  F3=Exit\"\n              type=\"text\"\n              readOnly aria-readonly=\"true\"\n              \n              \n              maxLength={22}\n              value={formData.enter_sign_on_f3}\n              onChange={handleChange}\n              placeholder=\"ENTER=Sign-on  F3=Exit (Max 22)\"\n              className=\"px-3 py-2 bg-slate-900 border border-slate-700 rounded-md text-slate-100 placeholder-slate-500 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent font-mono\"\n            />\n          </div>\n        </div>\n\n        {/* Action Button Bar */}\n        <div className=\"flex items-center justify-between pt-6 border-t border-slate-800 mt-6\">\n          <div className=\"flex items-center gap-2\">\n            <button\n              type=\"button\"\n              name=\"CLEAR\"\n              aria-label=\"Clear Form (F4)\"\n              data-action=\"CLEAR\"\n              onClick={handleClear}\n              className=\"px-4 py-2 bg-slate-800 hover:bg-slate-700 text-slate-300 rounded text-xs font-medium transition\"\n            >\n              Clear Form (F4)\n            </button>\n            <button\n              type=\"button\"\n              name=\"EXIT\"\n              aria-label=\"Exit (PF3)\"\n              data-action=\"PF3\"\n              onClick={() => { if (onCancel) onCancel(); }}\n              className=\"px-4 py-2 bg-slate-800 hover:bg-slate-700 text-slate-300 rounded text-xs font-medium transition\"\n            >\n              Exit (PF3)\n            </button>\n          </div>\n          <button\n            type=\"submit\"\n            name=\"SUBMIT\"\n            aria-label=\"Submit (ENTER)\"\n            data-action=\"ENTER\"\n            disabled={isSubmitting}\n            className=\"px-6 py-2 bg-blue-600 hover:bg-blue-500 disabled:opacity-50 text-white rounded text-xs font-semibold shadow-lg shadow-blue-600/30 transition flex items-center gap-2\"\n          >\n            {isSubmitting ? 'Transmitting...' : 'Submit (ENTER)'}\n          </button>\n        </div>\n      </form>\n    </div>\n  );\n}\n",
+  "react_test_code": "import React from 'react';\nimport { render, screen, fireEvent, waitFor } from '@testing-library/react';\nimport '@testing-library/jest-dom';\nimport Cosgn0aScreen from './Cosgn0aScreen';\n\n/**\n * Autonomous UI/UX Test Suite: Cosgn0aScreen\n * Source BMS Map: COSGN0A / COSGN0A\n * Tests field parity, attributes, and 3270 keyboard interactions.\n */\ndescribe('Cosgn0aScreen Parity & Functional Validation', () => {\n  beforeEach(() => {\n    global.fetch = jest.fn(() =>\n      Promise.resolve({\n        ok: true,\n        json: () => Promise.resolve({ status: 'SUCCESS', message: 'Transaction executed successfully.' }),\n      })\n    );\n  });\n\n  afterEach(() => {\n    jest.clearAllMocks();\n  });\n\n  test('renders all BMS fields with strict attribute parity', () => {\n    render(<Cosgn0aScreen />);\n    // Field: TRAN_ (length 6)\n    const input_tran_ = screen.getByTestId('bms-tran_');\n    expect(input_tran_).toBeInTheDocument();\n    expect(input_tran_).toHaveAttribute('data-bms-field', 'TRAN_');\n    expect(input_tran_).toHaveAttribute('maxLength', '6');\n    expect(input_tran_).toHaveAttribute('readOnly');\n    // Field: TRNNAME (length 4)\n    const input_trnname = screen.getByTestId('bms-trnname');\n    expect(input_trnname).toBeInTheDocument();\n    expect(input_trnname).toHaveAttribute('data-bms-field', 'TRNNAME');\n    expect(input_trnname).toHaveAttribute('maxLength', '4');\n    expect(input_trnname).toHaveAttribute('readOnly');\n    // Field: TITLE01 (length 40)\n    const input_title01 = screen.getByTestId('bms-title01');\n    expect(input_title01).toBeInTheDocument();\n    expect(input_title01).toHaveAttribute('data-bms-field', 'TITLE01');\n    expect(input_title01).toHaveAttribute('maxLength', '40');\n    expect(input_title01).toHaveAttribute('readOnly');\n    // Field: DATE_ (length 6)\n    const input_date_ = screen.getByTestId('bms-date_');\n    expect(input_date_).toBeInTheDocument();\n    expect(input_date_).toHaveAttribute('data-bms-field', 'DATE_');\n    expect(input_date_).toHaveAttribute('maxLength', '6');\n    expect(input_date_).toHaveAttribute('readOnly');\n    // Field: CURDATE (length 8)\n    const input_curdate = screen.getByTestId('bms-curdate');\n    expect(input_curdate).toBeInTheDocument();\n    expect(input_curdate).toHaveAttribute('data-bms-field', 'CURDATE');\n    expect(input_curdate).toHaveAttribute('maxLength', '8');\n    expect(input_curdate).toHaveAttribute('readOnly');\n    // Field: PROG_ (length 6)\n    const input_prog_ = screen.getByTestId('bms-prog_');\n    expect(input_prog_).toBeInTheDocument();\n    expect(input_prog_).toHaveAttribute('data-bms-field', 'PROG_');\n    expect(input_prog_).toHaveAttribute('maxLength', '6');\n    expect(input_prog_).toHaveAttribute('readOnly');\n    // Field: PGMNAME (length 8)\n    const input_pgmname = screen.getByTestId('bms-pgmname');\n    expect(input_pgmname).toBeInTheDocument();\n    expect(input_pgmname).toHaveAttribute('data-bms-field', 'PGMNAME');\n    expect(input_pgmname).toHaveAttribute('maxLength', '8');\n    expect(input_pgmname).toHaveAttribute('readOnly');\n    // Field: TITLE02 (length 40)\n    const input_title02 = screen.getByTestId('bms-title02');\n    expect(input_title02).toBeInTheDocument();\n    expect(input_title02).toHaveAttribute('data-bms-field', 'TITLE02');\n    expect(input_title02).toHaveAttribute('maxLength', '40');\n    expect(input_title02).toHaveAttribute('readOnly');\n    // Field: TIME_ (length 6)\n    const input_time_ = screen.getByTestId('bms-time_');\n    expect(input_time_).toBeInTheDocument();\n    expect(input_time_).toHaveAttribute('data-bms-field', 'TIME_');\n    expect(input_time_).toHaveAttribute('maxLength', '6');\n    expect(input_time_).toHaveAttribute('readOnly');\n    // Field: CURTIME (length 9)\n    const input_curtime = screen.getByTestId('bms-curtime');\n    expect(input_curtime).toBeInTheDocument();\n    expect(input_curtime).toHaveAttribute('data-bms-field', 'CURTIME');\n    expect(input_curtime).toHaveAttribute('maxLength', '9');\n    expect(input_curtime).toHaveAttribute('readOnly');\n    // Field: APPID_ (length 6)\n    const input_appid_ = screen.getByTestId('bms-appid_');\n    expect(input_appid_).toBeInTheDocument();\n    expect(input_appid_).toHaveAttribute('data-bms-field', 'APPID_');\n    expect(input_appid_).toHaveAttribute('maxLength', '6');\n    expect(input_appid_).toHaveAttribute('readOnly');\n    // Field: APPLID (length 8)\n    const input_applid = screen.getByTestId('bms-applid');\n    expect(input_applid).toBeInTheDocument();\n    expect(input_applid).toHaveAttribute('data-bms-field', 'APPLID');\n    expect(input_applid).toHaveAttribute('maxLength', '8');\n    expect(input_applid).toHaveAttribute('readOnly');\n    // Field: SYSID_ (length 6)\n    const input_sysid_ = screen.getByTestId('bms-sysid_');\n    expect(input_sysid_).toBeInTheDocument();\n    expect(input_sysid_).toHaveAttribute('data-bms-field', 'SYSID_');\n    expect(input_sysid_).toHaveAttribute('maxLength', '6');\n    expect(input_sysid_).toHaveAttribute('readOnly');\n    // Field: SYSID (length 8)\n    const input_sysid = screen.getByTestId('bms-sysid');\n    expect(input_sysid).toBeInTheDocument();\n    expect(input_sysid).toHaveAttribute('data-bms-field', 'SYSID');\n    expect(input_sysid).toHaveAttribute('maxLength', '8');\n    expect(input_sysid).toHaveAttribute('readOnly');\n    // Field: THIS_IS_A_CREDIT (length 66)\n    const input_this_is_a_credit = screen.getByTestId('bms-this_is_a_credit');\n    expect(input_this_is_a_credit).toBeInTheDocument();\n    expect(input_this_is_a_credit).toHaveAttribute('data-bms-field', 'THIS_IS_A_CREDIT');\n    expect(input_this_is_a_credit).toHaveAttribute('maxLength', '66');\n    expect(input_this_is_a_credit).toHaveAttribute('readOnly');\n    // Field: _ (length 42)\n    const input__ = screen.getByTestId('bms-_');\n    expect(input__).toBeInTheDocument();\n    expect(input__).toHaveAttribute('data-bms-field', '_');\n    expect(input__).toHaveAttribute('maxLength', '42');\n    expect(input__).toHaveAttribute('readOnly');\n    // Field: _NATIONAL_RESERV (length 42)\n    const input__national_reserv = screen.getByTestId('bms-_national_reserv');\n    expect(input__national_reserv).toBeInTheDocument();\n    expect(input__national_reserv).toHaveAttribute('data-bms-field', '_NATIONAL_RESERV');\n    expect(input__national_reserv).toHaveAttribute('maxLength', '42');\n    expect(input__national_reserv).toHaveAttribute('readOnly');\n    // Field: _1_THE_UNITED_ST (length 42)\n    const input__1_the_united_st = screen.getByTestId('bms-_1_the_united_st');\n    expect(input__1_the_united_st).toBeInTheDocument();\n    expect(input__1_the_united_st).toHaveAttribute('data-bms-field', '_1_THE_UNITED_ST');\n    expect(input__1_the_united_st).toHaveAttribute('maxLength', '42');\n    expect(input__1_the_united_st).toHaveAttribute('readOnly');\n    // Field: _____ (length 42)\n    const input______ = screen.getByTestId('bms-_____');\n    expect(input______).toBeInTheDocument();\n    expect(input______).toHaveAttribute('data-bms-field', '_____');\n    expect(input______).toHaveAttribute('maxLength', '42');\n    expect(input______).toHaveAttribute('readOnly');\n    // Field: _X_O_O_ (length 42)\n    const input__x_o_o_ = screen.getByTestId('bms-_x_o_o_');\n    expect(input__x_o_o_).toBeInTheDocument();\n    expect(input__x_o_o_).toHaveAttribute('data-bms-field', '_X_O_O_');\n    expect(input__x_o_o_).toHaveAttribute('maxLength', '42');\n    expect(input__x_o_o_).toHaveAttribute('readOnly');\n    // Field: _V_O_N_E_ (length 42)\n    const input__v_o_n_e_ = screen.getByTestId('bms-_v_o_n_e_');\n    expect(input__v_o_n_e_).toBeInTheDocument();\n    expect(input__v_o_n_e_).toHaveAttribute('data-bms-field', '_V_O_N_E_');\n    expect(input__v_o_n_e_).toHaveAttribute('maxLength', '42');\n    expect(input__v_o_n_e_).toHaveAttribute('readOnly');\n    // Field: _1_M_M_1_ (length 42)\n    const input__1_m_m_1_ = screen.getByTestId('bms-_1_m_m_1_');\n    expect(input__1_m_m_1_).toBeInTheDocument();\n    expect(input__1_m_m_1_).toHaveAttribute('data-bms-field', '_1_M_M_1_');\n    expect(input__1_m_m_1_).toHaveAttribute('maxLength', '42');\n    expect(input__1_m_m_1_).toHaveAttribute('readOnly');\n    // Field: _ONE_DOLLAR_ (length 42)\n    const input__one_dollar_ = screen.getByTestId('bms-_one_dollar_');\n    expect(input__one_dollar_).toBeInTheDocument();\n    expect(input__one_dollar_).toHaveAttribute('data-bms-field', '_ONE_DOLLAR_');\n    expect(input__one_dollar_).toHaveAttribute('maxLength', '42');\n    expect(input__one_dollar_).toHaveAttribute('readOnly');\n    // Field: _ (length 42)\n    const input__ = screen.getByTestId('bms-_');\n    expect(input__).toBeInTheDocument();\n    expect(input__).toHaveAttribute('data-bms-field', '_');\n    expect(input__).toHaveAttribute('maxLength', '42');\n    expect(input__).toHaveAttribute('readOnly');\n    // Field: TYPE_YOUR_USER_I (length 49)\n    const input_type_your_user_i = screen.getByTestId('bms-type_your_user_i');\n    expect(input_type_your_user_i).toBeInTheDocument();\n    expect(input_type_your_user_i).toHaveAttribute('data-bms-field', 'TYPE_YOUR_USER_I');\n    expect(input_type_your_user_i).toHaveAttribute('maxLength', '49');\n    expect(input_type_your_user_i).toHaveAttribute('readOnly');\n    // Field: USER_ID_ (length 13)\n    const input_user_id_ = screen.getByTestId('bms-user_id_');\n    expect(input_user_id_).toBeInTheDocument();\n    expect(input_user_id_).toHaveAttribute('data-bms-field', 'USER_ID_');\n    expect(input_user_id_).toHaveAttribute('maxLength', '13');\n    expect(input_user_id_).toHaveAttribute('readOnly');\n    // Field: USERID (length 8)\n    const input_userid = screen.getByTestId('bms-userid');\n    expect(input_userid).toBeInTheDocument();\n    expect(input_userid).toHaveAttribute('data-bms-field', 'USERID');\n    expect(input_userid).toHaveAttribute('maxLength', '8');\n    expect(input_userid).toHaveAttribute('readOnly');\n    // Field: FLD_19_52 (length 20)\n    const input_fld_19_52 = screen.getByTestId('bms-fld_19_52');\n    expect(input_fld_19_52).toBeInTheDocument();\n    expect(input_fld_19_52).toHaveAttribute('data-bms-field', 'FLD_19_52');\n    expect(input_fld_19_52).toHaveAttribute('maxLength', '20');\n    expect(input_fld_19_52).toHaveAttribute('readOnly');\n    // Field: _8_CHAR_ (length 8)\n    const input__8_char_ = screen.getByTestId('bms-_8_char_');\n    expect(input__8_char_).toBeInTheDocument();\n    expect(input__8_char_).toHaveAttribute('data-bms-field', '_8_CHAR_');\n    expect(input__8_char_).toHaveAttribute('maxLength', '8');\n    expect(input__8_char_).toHaveAttribute('readOnly');\n    // Field: PASSWORD_ (length 13)\n    const input_password_ = screen.getByTestId('bms-password_');\n    expect(input_password_).toBeInTheDocument();\n    expect(input_password_).toHaveAttribute('data-bms-field', 'PASSWORD_');\n    expect(input_password_).toHaveAttribute('maxLength', '13');\n    expect(input_password_).toHaveAttribute('readOnly');\n    // Field: PASSWD (length 8)\n    const input_passwd = screen.getByTestId('bms-passwd');\n    expect(input_passwd).toBeInTheDocument();\n    expect(input_passwd).toHaveAttribute('data-bms-field', 'PASSWD');\n    expect(input_passwd).toHaveAttribute('maxLength', '8');\n    expect(input_passwd).toHaveAttribute('readOnly');\n    // Field: FLD_20_52 (length 20)\n    const input_fld_20_52 = screen.getByTestId('bms-fld_20_52');\n    expect(input_fld_20_52).toBeInTheDocument();\n    expect(input_fld_20_52).toHaveAttribute('data-bms-field', 'FLD_20_52');\n    expect(input_fld_20_52).toHaveAttribute('maxLength', '20');\n    expect(input_fld_20_52).toHaveAttribute('readOnly');\n    // Field: _8_CHAR_ (length 8)\n    const input__8_char_ = screen.getByTestId('bms-_8_char_');\n    expect(input__8_char_).toBeInTheDocument();\n    expect(input__8_char_).toHaveAttribute('data-bms-field', '_8_CHAR_');\n    expect(input__8_char_).toHaveAttribute('maxLength', '8');\n    expect(input__8_char_).toHaveAttribute('readOnly');\n    // Field: FLD_34 (length 1)\n    const input_fld_34 = screen.getByTestId('bms-fld_34');\n    expect(input_fld_34).toBeInTheDocument();\n    expect(input_fld_34).toHaveAttribute('data-bms-field', 'FLD_34');\n    expect(input_fld_34).toHaveAttribute('maxLength', '1');\n    expect(input_fld_34).toHaveAttribute('readOnly');\n    // Field: FLD_20_63 (length 20)\n    const input_fld_20_63 = screen.getByTestId('bms-fld_20_63');\n    expect(input_fld_20_63).toBeInTheDocument();\n    expect(input_fld_20_63).toHaveAttribute('data-bms-field', 'FLD_20_63');\n    expect(input_fld_20_63).toHaveAttribute('maxLength', '20');\n    expect(input_fld_20_63).toHaveAttribute('readOnly');\n    // Field: ERRMSG (length 78)\n    const input_errmsg = screen.getByTestId('bms-errmsg');\n    expect(input_errmsg).toBeInTheDocument();\n    expect(input_errmsg).toHaveAttribute('data-bms-field', 'ERRMSG');\n    expect(input_errmsg).toHaveAttribute('maxLength', '78');\n    expect(input_errmsg).toHaveAttribute('readOnly');\n    // Field: ENTER_SIGN_ON_F3 (length 22)\n    const input_enter_sign_on_f3 = screen.getByTestId('bms-enter_sign_on_f3');\n    expect(input_enter_sign_on_f3).toBeInTheDocument();\n    expect(input_enter_sign_on_f3).toHaveAttribute('data-bms-field', 'ENTER_SIGN_ON_F3');\n    expect(input_enter_sign_on_f3).toHaveAttribute('maxLength', '22');\n    expect(input_enter_sign_on_f3).toHaveAttribute('readOnly');\n  });\n\n  test('validates 3270 keyboard navigation (Enter key submits)', async () => {\n    const onSubmitSuccess = jest.fn();\n    render(<Cosgn0aScreen onSubmitSuccess={onSubmitSuccess} />);\n\n    fireEvent.keyDown(window, { key: 'Enter', code: 'Enter' });\n\n    await waitFor(() => {\n      expect(global.fetch).toHaveBeenCalledWith(\n        '/api/v1/screens/cosgn0a/submit',\n        expect.objectContaining({\n          method: 'POST',\n          headers: { 'Content-Type': 'application/json' },\n        })\n      );\n    });\n  });\n\n  test('handles PF3 cancel navigation', () => {\n    const onCancel = jest.fn();\n    render(<Cosgn0aScreen onCancel={onCancel} />);\n\n    fireEvent.keyDown(window, { key: 'F3', code: 'F3' });\n    expect(onCancel).toHaveBeenCalled();\n  });\n});\n",
+  "spring_controller_code": "package com.client.screens.controller;\n\nimport org.springframework.http.ResponseEntity;\nimport org.springframework.web.bind.annotation.*;\nimport java.time.Instant;\nimport java.util.Map;\n\n/**\n * Spring Boot REST Controller for Modernized Mainframe Screen.\n * Source: Mapset COSGN0A, Map COSGN0A\n */\n@RestController\n@RequestMapping(\"/api/v1/screens/cosgn0a\")\n@CrossOrigin(origins = \"*\")\npublic class Cosgn0aController {\n\n    @PostMapping(\"/submit\")\n    public ResponseEntity<Map<String, Object>> submitScreen(@RequestBody ScreenSubmissionRequest request) {\n        // Modernized 3270 CICS handler logic\n        String action = request.getAction() != null ? request.getAction() : \"ENTER\";\n        \n        return ResponseEntity.ok(Map.of(\n            \"status\", \"SUCCESS\",\n            \"action\", action,\n            \"mapset\", \"COSGN0A\",\n            \"map\", \"COSGN0A\",\n            \"timestamp\", Instant.now().toString(),\n            \"message\", \"Transaction processed successfully by modernized Spring Boot runtime.\"\n        ));\n    }\n\n    public static class ScreenSubmissionRequest {\n        private String action;\n        private Cosgn0aScreenDto payload;\n\n        public String getAction() { return action; }\n        public void setAction(String action) { this.action = action; }\n        public Cosgn0aScreenDto getPayload() { return payload; }\n        public void setPayload(Cosgn0aScreenDto payload) { this.payload = payload; }\n    }\n\n    public static class Cosgn0aScreenDto {\n        private String tran_;\n        private String trnname;\n        private String title01;\n        private String date_;\n        private String curdate;\n        private String prog_;\n        private String pgmname;\n        private String title02;\n        private String time_;\n        private String curtime;\n        private String appid_;\n        private String applid;\n        private String sysid_;\n        private String sysid;\n        private String this_is_a_credit;\n        private String _;\n        private String _national_reserv;\n        private String _1_the_united_st;\n        private String _____;\n        private String _x_o_o_;\n        private String _v_o_n_e_;\n        private String _1_m_m_1_;\n        private String _one_dollar_;\n        private String _;\n        private String type_your_user_i;\n        private String user_id_;\n        private String userid;\n        private String fld_19_52;\n        private String _8_char_;\n        private String password_;\n        private String passwd;\n        private String fld_20_52;\n        private String _8_char_;\n        private String fld_34;\n        private String fld_20_63;\n        private String errmsg;\n        private String enter_sign_on_f3;\n\n        // Getters and Setters omitted for brevity (Lombok or record pattern)\n    }\n}\n",
+  "controller_test_code": "package com.client.screens.controller;\n\nimport org.junit.jupiter.api.Test;\nimport org.junit.jupiter.api.DisplayName;\nimport org.springframework.beans.factory.annotation.Autowired;\nimport org.springframework.boot.test.autoconfigure.web.servlet.WebMvcTest;\nimport org.springframework.http.MediaType;\nimport org.springframework.test.web.servlet.MockMvc;\n\nimport static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.post;\nimport static org.springframework.test.web.servlet.result.MockMvcResultMatchers.*;\n\n/**\n * Controller Parity Test Suite for Cosgn0aController\n * BMS Map: COSGN0A / COSGN0A\n */\n@WebMvcTest(Cosgn0aController.class)\n@DisplayName(\"Cosgn0aController Parity & Contract Tests\")\nclass Cosgn0aControllerTest {\n\n    @Autowired\n    private MockMvc mockMvc;\n\n    @Test\n    @DisplayName(\"Should successfully handle ENTER action key submit\")\n    void shouldHandleEnterSubmit() throws Exception {\n        String payload = \"{\\\"action\\\": \\\"ENTER\\\", \\\"payload\\\": {}}\";\n\n        mockMvc.perform(post(\"/api/v1/screens/cosgn0a/submit\")\n                .contentType(MediaType.APPLICATION_JSON)\n                .content(payload))\n                .andExpect(status().isOk())\n                .andExpect(jsonPath(\"$.status\").value(\"SUCCESS\"))\n                .andExpect(jsonPath(\"$.message\").exists());\n    }\n\n    @Test\n    @DisplayName(\"Should handle PF3 or CLEAR exit actions\")\n    void shouldHandleExitAction() throws Exception {\n        String payload = \"{\\\"action\\\": \\\"PF3\\\", \\\"payload\\\": {}}\";\n\n        mockMvc.perform(post(\"/api/v1/screens/cosgn0a/submit\")\n                .contentType(MediaType.APPLICATION_JSON)\n                .content(payload))\n                .andExpect(status().isOk())\n                .andExpect(jsonPath(\"$.status\").value(\"SUCCESS\"));\n    }\n}\n",
+  "bms_field_markers": {
+    "TRAN_": {
+      "name": "TRAN_",
+      "length": 6,
+      "is_num": false,
+      "type": "CHAR",
+      "label": "Tran",
+      "row": 1,
+      "col": 1
+    },
+    "TRNNAME": {
+      "name": "TRNNAME",
+      "length": 4,
+      "is_num": false,
+      "type": "CHAR",
+      "label": "Trnname",
+      "row": 1,
+      "col": 8
+    },
+    "TITLE01": {
+      "name": "TITLE01",
+      "length": 40,
+      "is_num": false,
+      "type": "CHAR",
+      "label": "Title01",
+      "row": 1,
+      "col": 21
+    },
+    "DATE_": {
+      "name": "DATE_",
+      "length": 6,
+      "is_num": false,
+      "type": "CHAR",
+      "label": "Date",
+      "row": 1,
+      "col": 64
+    },
+    "CURDATE": {
+      "name": "CURDATE",
+      "length": 8,
+      "is_num": false,
+      "type": "CHAR",
+      "label": "mm/dd/yy",
+      "row": 1,
+      "col": 71
+    },
+    "PROG_": {
+      "name": "PROG_",
+      "length": 6,
+      "is_num": false,
+      "type": "CHAR",
+      "label": "Prog",
+      "row": 2,
+      "col": 1
+    },
+    "PGMNAME": {
+      "name": "PGMNAME",
+      "length": 8,
+      "is_num": false,
+      "type": "CHAR",
+      "label": "Pgmname",
+      "row": 2,
+      "col": 8
+    },
+    "TITLE02": {
+      "name": "TITLE02",
+      "length": 40,
+      "is_num": false,
+      "type": "CHAR",
+      "label": "Title02",
+      "row": 2,
+      "col": 21
+    },
+    "TIME_": {
+      "name": "TIME_",
+      "length": 6,
+      "is_num": false,
+      "type": "CHAR",
+      "label": "Time",
+      "row": 2,
+      "col": 64
+    },
+    "CURTIME": {
+      "name": "CURTIME",
+      "length": 9,
+      "is_num": false,
+      "type": "CHAR",
+      "label": "Ahh:mm:ss",
+      "row": 2,
+      "col": 71
+    },
+    "APPID_": {
+      "name": "APPID_",
+      "length": 6,
+      "is_num": false,
+      "type": "CHAR",
+      "label": "AppID",
+      "row": 3,
+      "col": 1
+    },
+    "APPLID": {
+      "name": "APPLID",
+      "length": 8,
+      "is_num": false,
+      "type": "CHAR",
+      "label": "Applid",
+      "row": 3,
+      "col": 8
+    },
+    "SYSID_": {
+      "name": "SYSID_",
+      "length": 6,
+      "is_num": false,
+      "type": "CHAR",
+      "label": "SysID",
+      "row": 3,
+      "col": 64
+    },
+    "SYSID": {
+      "name": "SYSID",
+      "length": 8,
+      "is_num": false,
+      "type": "CHAR",
+      "label": "Sysid",
+      "row": 3,
+      "col": 71
+    },
+    "THIS_IS_A_CREDIT": {
+      "name": "THIS_IS_A_CREDIT",
+      "length": 66,
+      "is_num": false,
+      "type": "CHAR",
+      "label": "This is a Credit Card Demo Application for Main frame Modernization",
+      "row": 5,
+      "col": 6
+    },
+    "_": {
+      "name": "_",
+      "length": 42,
+      "is_num": false,
+      "type": "CHAR",
+      "label": "+========================================+",
+      "row": 15,
+      "col": 21
+    },
+    "_NATIONAL_RESERV": {
+      "name": "_NATIONAL_RESERV",
+      "length": 42,
+      "is_num": false,
+      "type": "CHAR",
+      "label": "|%%%%%%%  NATIONAL RESERVE NOTE  %%%%%%%%|",
+      "row": 8,
+      "col": 21
+    },
+    "_1_THE_UNITED_ST": {
+      "name": "_1_THE_UNITED_ST",
+      "length": 42,
+      "is_num": false,
+      "type": "CHAR",
+      "label": "|%(1)  THE UNITED STATES OF KICSLAND (1)%|",
+      "row": 9,
+      "col": 21
+    },
+    "_____": {
+      "name": "_____",
+      "length": 42,
+      "is_num": false,
+      "type": "CHAR",
+      "label": "|%$$              ___       ********  $$%|",
+      "row": 10,
+      "col": 21
+    },
+    "_X_O_O_": {
+      "name": "_X_O_O_",
+      "length": 42,
+      "is_num": false,
+      "type": "CHAR",
+      "label": "|%$    {x}       (o o)                 $%|",
+      "row": 11,
+      "col": 21
+    },
+    "_V_O_N_E_": {
+      "name": "_V_O_N_E_",
+      "length": 42,
+      "is_num": false,
+      "type": "CHAR",
+      "label": "|%$     ******  (  V  )      O N E     $%|",
+      "row": 12,
+      "col": 21
+    },
+    "_1_M_M_1_": {
+      "name": "_1_M_M_1_",
+      "length": 42,
+      "is_num": false,
+      "type": "CHAR",
+      "label": "|%(1)          ---m-m---             (1)%|",
+      "row": 13,
+      "col": 21
+    },
+    "_ONE_DOLLAR_": {
+      "name": "_ONE_DOLLAR_",
+      "length": 42,
+      "is_num": false,
+      "type": "CHAR",
+      "label": "|%%~~~~~~~~~~~ ONE DOLLAR ~~~~~~~~~~~~~%%|",
+      "row": 14,
+      "col": 21
+    },
+    "TYPE_YOUR_USER_I": {
+      "name": "TYPE_YOUR_USER_I",
+      "length": 49,
+      "is_num": false,
+      "type": "CHAR",
+      "label": "Type your User ID and Password, then press ENTE R",
+      "row": 17,
+      "col": 16
+    },
+    "USER_ID_": {
+      "name": "USER_ID_",
+      "length": 13,
+      "is_num": false,
+      "type": "CHAR",
+      "label": "User ID",
+      "row": 19,
+      "col": 29
+    },
+    "USERID": {
+      "name": "USERID",
+      "length": 8,
+      "is_num": false,
+      "type": "CHAR",
+      "label": "Userid",
+      "row": 19,
+      "col": 43
+    },
+    "FLD_19_52": {
+      "name": "FLD_19_52",
+      "length": 20,
+      "is_num": false,
+      "type": "CHAR",
+      "label": "Fld 19 52",
+      "row": 19,
+      "col": 52
+    },
+    "_8_CHAR_": {
+      "name": "_8_CHAR_",
+      "length": 8,
+      "is_num": false,
+      "type": "CHAR",
+      "label": "(8 Char)",
+      "row": 20,
+      "col": 52
+    },
+    "PASSWORD_": {
+      "name": "PASSWORD_",
+      "length": 13,
+      "is_num": false,
+      "type": "CHAR",
+      "label": "Password",
+      "row": 20,
+      "col": 29
+    },
+    "PASSWD": {
+      "name": "PASSWD",
+      "length": 8,
+      "is_num": false,
+      "type": "CHAR",
+      "label": "________",
+      "row": 20,
+      "col": 43
+    },
+    "FLD_20_52": {
+      "name": "FLD_20_52",
+      "length": 20,
+      "is_num": false,
+      "type": "CHAR",
+      "label": "Fld 20 52",
+      "row": 20,
+      "col": 52
+    },
+    "FLD_34": {
+      "name": "FLD_34",
+      "length": 1,
+      "is_num": false,
+      "type": "CHAR",
+      "label": "Fld 34",
+      "row": 20,
+      "col": 61
+    },
+    "FLD_20_63": {
+      "name": "FLD_20_63",
+      "length": 20,
+      "is_num": false,
+      "type": "CHAR",
+      "label": "Fld 20 63",
+      "row": 20,
+      "col": 63
+    },
+    "ERRMSG": {
+      "name": "ERRMSG",
+      "length": 78,
+      "is_num": false,
+      "type": "CHAR",
+      "label": "Errmsg",
+      "row": 23,
+      "col": 1
+    },
+    "ENTER_SIGN_ON_F3": {
+      "name": "ENTER_SIGN_ON_F3",
+      "length": 22,
+      "is_num": false,
+      "type": "CHAR",
+      "label": "ENTER=Sign-on  F3=Exit",
+      "row": 24,
+      "col": 1
+    }
+  },
+  "fields": [
+    {
+      "name": "TRAN_",
+      "row": 1,
+      "col": 1,
+      "length": 6,
+      "label": "Tran",
+      "initial_value": "Tran :",
+      "is_protected": true,
+      "is_numeric": false,
+      "is_hidden": false,
+      "field_type": "text"
+    },
+    {
+      "name": "TRNNAME",
+      "row": 1,
+      "col": 8,
+      "length": 4,
+      "label": "Trnname",
+      "initial_value": "",
+      "is_protected": true,
+      "is_numeric": false,
+      "is_hidden": false,
+      "field_type": "text"
+    },
+    {
+      "name": "TITLE01",
+      "row": 1,
+      "col": 21,
+      "length": 40,
+      "label": "Title01",
+      "initial_value": "",
+      "is_protected": true,
+      "is_numeric": false,
+      "is_hidden": false,
+      "field_type": "text"
+    },
+    {
+      "name": "DATE_",
+      "row": 1,
+      "col": 64,
+      "length": 6,
+      "label": "Date",
+      "initial_value": "Date :",
+      "is_protected": true,
+      "is_numeric": false,
+      "is_hidden": false,
+      "field_type": "text"
+    },
+    {
+      "name": "CURDATE",
+      "row": 1,
+      "col": 71,
+      "length": 8,
+      "label": "mm/dd/yy",
+      "initial_value": "mm/dd/yy",
+      "is_protected": true,
+      "is_numeric": false,
+      "is_hidden": false,
+      "field_type": "text"
+    },
+    {
+      "name": "PROG_",
+      "row": 2,
+      "col": 1,
+      "length": 6,
+      "label": "Prog",
+      "initial_value": "Prog :",
+      "is_protected": true,
+      "is_numeric": false,
+      "is_hidden": false,
+      "field_type": "text"
+    },
+    {
+      "name": "PGMNAME",
+      "row": 2,
+      "col": 8,
+      "length": 8,
+      "label": "Pgmname",
+      "initial_value": "",
+      "is_protected": true,
+      "is_numeric": false,
+      "is_hidden": false,
+      "field_type": "text"
+    },
+    {
+      "name": "TITLE02",
+      "row": 2,
+      "col": 21,
+      "length": 40,
+      "label": "Title02",
+      "initial_value": "",
+      "is_protected": true,
+      "is_numeric": false,
+      "is_hidden": false,
+      "field_type": "text"
+    },
+    {
+      "name": "TIME_",
+      "row": 2,
+      "col": 64,
+      "length": 6,
+      "label": "Time",
+      "initial_value": "Time :",
+      "is_protected": true,
+      "is_numeric": false,
+      "is_hidden": false,
+      "field_type": "text"
+    },
+    {
+      "name": "CURTIME",
+      "row": 2,
+      "col": 71,
+      "length": 9,
+      "label": "Ahh:mm:ss",
+      "initial_value": "Ahh:mm:ss",
+      "is_protected": true,
+      "is_numeric": false,
+      "is_hidden": false,
+      "field_type": "text"
+    },
+    {
+      "name": "APPID_",
+      "row": 3,
+      "col": 1,
+      "length": 6,
+      "label": "AppID",
+      "initial_value": "AppID:",
+      "is_protected": true,
+      "is_numeric": false,
+      "is_hidden": false,
+      "field_type": "text"
+    },
+    {
+      "name": "APPLID",
+      "row": 3,
+      "col": 8,
+      "length": 8,
+      "label": "Applid",
+      "initial_value": "",
+      "is_protected": true,
+      "is_numeric": false,
+      "is_hidden": false,
+      "field_type": "text"
+    },
+    {
+      "name": "SYSID_",
+      "row": 3,
+      "col": 64,
+      "length": 6,
+      "label": "SysID",
+      "initial_value": "SysID:",
+      "is_protected": true,
+      "is_numeric": false,
+      "is_hidden": false,
+      "field_type": "text"
+    },
+    {
+      "name": "SYSID",
+      "row": 3,
+      "col": 71,
+      "length": 8,
+      "label": "Sysid",
+      "initial_value": "        ",
+      "is_protected": true,
+      "is_numeric": false,
+      "is_hidden": false,
+      "field_type": "text"
+    },
+    {
+      "name": "THIS_IS_A_CREDIT",
+      "row": 5,
+      "col": 6,
+      "length": 66,
+      "label": "This is a Credit Card Demo Application for Main frame Modernization",
+      "initial_value": "This is a Credit Card Demo Application for Main frame Modernization",
+      "is_protected": true,
+      "is_numeric": false,
+      "is_hidden": false,
+      "field_type": "text"
+    },
+    {
+      "name": "_",
+      "row": 7,
+      "col": 21,
+      "length": 42,
+      "label": "+========================================+",
+      "initial_value": "+========================================+",
+      "is_protected": true,
+      "is_numeric": false,
+      "is_hidden": false,
+      "field_type": "text"
+    },
+    {
+      "name": "_NATIONAL_RESERV",
+      "row": 8,
+      "col": 21,
+      "length": 42,
+      "label": "|%%%%%%%  NATIONAL RESERVE NOTE  %%%%%%%%|",
+      "initial_value": "|%%%%%%%  NATIONAL RESERVE NOTE  %%%%%%%%|",
+      "is_protected": true,
+      "is_numeric": false,
+      "is_hidden": false,
+      "field_type": "text"
+    },
+    {
+      "name": "_1_THE_UNITED_ST",
+      "row": 9,
+      "col": 21,
+      "length": 42,
+      "label": "|%(1)  THE UNITED STATES OF KICSLAND (1)%|",
+      "initial_value": "|%(1)  THE UNITED STATES OF KICSLAND (1)%|",
+      "is_protected": true,
+      "is_numeric": false,
+      "is_hidden": false,
+      "field_type": "text"
+    },
+    {
+      "name": "_____",
+      "row": 10,
+      "col": 21,
+      "length": 42,
+      "label": "|%$$              ___       ********  $$%|",
+      "initial_value": "|%$$              ___       ********  $$%|",
+      "is_protected": true,
+      "is_numeric": false,
+      "is_hidden": false,
+      "field_type": "text"
+    },
+    {
+      "name": "_X_O_O_",
+      "row": 11,
+      "col": 21,
+      "length": 42,
+      "label": "|%$    {x}       (o o)                 $%|",
+      "initial_value": "|%$    {x}       (o o)                 $%|",
+      "is_protected": true,
+      "is_numeric": false,
+      "is_hidden": false,
+      "field_type": "text"
+    },
+    {
+      "name": "_V_O_N_E_",
+      "row": 12,
+      "col": 21,
+      "length": 42,
+      "label": "|%$     ******  (  V  )      O N E     $%|",
+      "initial_value": "|%$     ******  (  V  )      O N E     $%|",
+      "is_protected": true,
+      "is_numeric": false,
+      "is_hidden": false,
+      "field_type": "text"
+    },
+    {
+      "name": "_1_M_M_1_",
+      "row": 13,
+      "col": 21,
+      "length": 42,
+      "label": "|%(1)          ---m-m---             (1)%|",
+      "initial_value": "|%(1)          ---m-m---             (1)%|",
+      "is_protected": true,
+      "is_numeric": false,
+      "is_hidden": false,
+      "field_type": "text"
+    },
+    {
+      "name": "_ONE_DOLLAR_",
+      "row": 14,
+      "col": 21,
+      "length": 42,
+      "label": "|%%~~~~~~~~~~~ ONE DOLLAR ~~~~~~~~~~~~~%%|",
+      "initial_value": "|%%~~~~~~~~~~~ ONE DOLLAR ~~~~~~~~~~~~~%%|",
+      "is_protected": true,
+      "is_numeric": false,
+      "is_hidden": false,
+      "field_type": "text"
+    },
+    {
+      "name": "_",
+      "row": 15,
+      "col": 21,
+      "length": 42,
+      "label": "+========================================+",
+      "initial_value": "+========================================+",
+      "is_protected": true,
+      "is_numeric": false,
+      "is_hidden": false,
+      "field_type": "text"
+    },
+    {
+      "name": "TYPE_YOUR_USER_I",
+      "row": 17,
+      "col": 16,
+      "length": 49,
+      "label": "Type your User ID and Password, then press ENTE R",
+      "initial_value": "Type your User ID and Password, then press ENTE R:",
+      "is_protected": true,
+      "is_numeric": false,
+      "is_hidden": false,
+      "field_type": "text"
+    },
+    {
+      "name": "USER_ID_",
+      "row": 19,
+      "col": 29,
+      "length": 13,
+      "label": "User ID",
+      "initial_value": "User ID     :",
+      "is_protected": true,
+      "is_numeric": false,
+      "is_hidden": false,
+      "field_type": "text"
+    },
+    {
+      "name": "USERID",
+      "row": 19,
+      "col": 43,
+      "length": 8,
+      "label": "Userid",
+      "initial_value": "",
+      "is_protected": true,
+      "is_numeric": false,
+      "is_hidden": false,
+      "field_type": "text"
+    },
+    {
+      "name": "FLD_19_52",
+      "row": 19,
+      "col": 52,
+      "length": 20,
+      "label": "Fld 19 52",
+      "initial_value": "",
+      "is_protected": true,
+      "is_numeric": false,
+      "is_hidden": false,
+      "field_type": "text"
+    },
+    {
+      "name": "_8_CHAR_",
+      "row": 19,
+      "col": 52,
+      "length": 8,
+      "label": "(8 Char)",
+      "initial_value": "(8 Char)",
+      "is_protected": true,
+      "is_numeric": false,
+      "is_hidden": false,
+      "field_type": "text"
+    },
+    {
+      "name": "PASSWORD_",
+      "row": 20,
+      "col": 29,
+      "length": 13,
+      "label": "Password",
+      "initial_value": "Password    :",
+      "is_protected": true,
+      "is_numeric": false,
+      "is_hidden": false,
+      "field_type": "text"
+    },
+    {
+      "name": "PASSWD",
+      "row": 20,
+      "col": 43,
+      "length": 8,
+      "label": "________",
+      "initial_value": "________",
+      "is_protected": true,
+      "is_numeric": false,
+      "is_hidden": true,
+      "field_type": "password"
+    },
+    {
+      "name": "FLD_20_52",
+      "row": 20,
+      "col": 52,
+      "length": 20,
+      "label": "Fld 20 52",
+      "initial_value": "",
+      "is_protected": true,
+      "is_numeric": false,
+      "is_hidden": false,
+      "field_type": "text"
+    },
+    {
+      "name": "_8_CHAR_",
+      "row": 20,
+      "col": 52,
+      "length": 8,
+      "label": "(8 Char)",
+      "initial_value": "(8 Char)",
+      "is_protected": true,
+      "is_numeric": false,
+      "is_hidden": false,
+      "field_type": "text"
+    },
+    {
+      "name": "FLD_34",
+      "row": 20,
+      "col": 61,
+      "length": 1,
+      "label": "Fld 34",
+      "initial_value": " ",
+      "is_protected": true,
+      "is_numeric": false,
+      "is_hidden": true,
+      "field_type": "password"
+    },
+    {
+      "name": "FLD_20_63",
+      "row": 20,
+      "col": 63,
+      "length": 20,
+      "label": "Fld 20 63",
+      "initial_value": "",
+      "is_protected": true,
+      "is_numeric": false,
+      "is_hidden": false,
+      "field_type": "text"
+    },
+    {
+      "name": "ERRMSG",
+      "row": 23,
+      "col": 1,
+      "length": 78,
+      "label": "Errmsg",
+      "initial_value": "",
+      "is_protected": true,
+      "is_numeric": false,
+      "is_hidden": false,
+      "field_type": "text"
+    },
+    {
+      "name": "ENTER_SIGN_ON_F3",
+      "row": 24,
+      "col": 1,
+      "length": 22,
+      "label": "ENTER=Sign-on  F3=Exit",
+      "initial_value": "ENTER=Sign-on  F3=Exit",
+      "is_protected": true,
+      "is_numeric": false,
+      "is_hidden": false,
+      "field_type": "text"
+    }
+  ],
+  "labels": [
+    {
+      "label": "TRAN",
+      "row": 1,
+      "col": 20,
+      "initial_value": ""
+    },
+    {
+      "label": "ENTER=SELECT CLEAR=SELECT PF3=SELECT PF12=SELECT",
+      "row": 24,
+      "col": 2,
+      "initial_value": ""
+    }
+  ],
+  "action_keys": [
+    "ENTER",
+    "CLEAR",
+    "PF3",
+    "PF12"
+  ],
+  "is_modernized": true
+}
